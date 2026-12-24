@@ -1,104 +1,39 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mahesh Ganorkar | DevOps and Cloud Engineer</title>
-<meta name="description" content="Portfolio of Mahesh Ganorkar, MCA student working in DevOps and AWS Cloud.">
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My AWS Hosted Website</title>
+  <!-- Link to external stylesheet -->
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<canvas id="cluster" aria-hidden="true"></canvas>
-<div class="orbs" aria-hidden="true"><i></i><i></i><i></i></div>
+  <header>
+    <h1>Hello from AWS! ☁️</h1>
+    <p>This website is hosted on Amazon S3 and delivered by CloudFront.</p>
+  </header>
 
-<nav class="glass" aria-label="Sections">
-  <span class="pill" aria-hidden="true"></span>
-  <a href="#home">Home</a>
-  <a href="#about">About</a>
-  <a href="#experience">Experience</a>
-  <a href="#projects">Projects</a>
-  <a href="#skills">Skills</a>
-  <a href="#contact">Contact</a>
-</nav>
+  <main>
+    <section>
+      <h2>About This Project</h2>
+      <p>Internship project at CODTECH: AWS Static Website Hosting.</p>
+    </section>
 
-<main>
-<section id="home" class="hero">
-  <div>
-    <h1>Mahesh Ganorkar</h1>
-    <p class="role">I work on <span id="typed">DevOps and AWS Cloud</span></p>
-    <p>Final-year MCA student who builds, deploys and automates applications on AWS.</p>
-    <p class="actions">
-      <a class="btn primary" href="https://drive.google.com/uc?export=download&amp;id=1D1BoEUnRm-WKplGs6k_gfA-DlIRJjwB8" target="_blank" rel="noopener">Download resume</a>
-      <a class="btn glass" href="#contact">Contact me</a>
-    </p>
-  </div>
-  <figure class="photo glass tilt"><img src="profile.jpg" alt="Mahesh Ganorkar"></figure>
-  <ol class="pipeline glass" aria-label="Delivery pipeline I work with">
-    <li>Git</li><li>Jenkins</li><li>Docker</li><li>Terraform</li><li>Kubernetes</li><li>AWS</li>
-  </ol>
-</section>
+    <section>
+      <h2>Services Used</h2>
+      <ul>
+        <li>Amazon S3 - stores the files</li>
+        <li>Amazon CloudFront - CDN + HTTPS</li>
+      </ul>
+    </section>
 
-<section id="about">
-  <h2>About me</h2>
-  <p>I have hands-on experience with Git, Docker, Kubernetes, Jenkins, Terraform, Ansible and CI/CD pipelines. I focus on automation, scalability and efficient development workflows.</p>
-  <div class="grid">
-    <article class="glass card"><h3>Master of Computer Applications</h3><p>G H Raisoni University, Amravati</p><p>2025 to 2027, CGPA 8.47</p></article>
-    <article class="glass card"><h3>Bachelor of Computer Applications</h3><p>Vidya Bharati Mahavidyalaya, Amravati</p><p>2022 to 2025, CGPA 7.34</p></article>
-  </div>
-</section>
+    <button id="btn">Click Me</button>
+    <p id="msg"></p>
+  </main>
 
-<section id="experience">
-  <h2>Experience</h2>
-  <article class="glass card">
-    <h3>DevOps Intern, CodeAlpha</h3>
-    <p>Remote virtual internship, February to July 2026</p>
-    <ul>
-      <li>Contributed to organizational projects using core DevOps practices and tools.</li>
-      <li>Picked up new technologies quickly and supported teammates.</li>
-      <li>Received a Letter of Recommendation and Certificate of Completion (ID CA/JN4/3591).</li>
-    </ul>
-  </article>
-</section>
+  <footer><p>&copy; 2026 Your Name</p></footer>
 
-<section id="projects">
-  <h2>Projects</h2>
-  <div class="grid">
-    <article class="glass card tilt">
-      <h3>Terraform EKS cluster</h3>
-      <p>AWS EKS cluster and node group built as code, with a custom VPC across 2 availability zones, NAT gateway, Spot instances and core add-ons.</p>
-      <p class="tags"><span>Terraform</span><span>AWS EKS</span><span>Kubernetes</span></p>
-      <a href="https://github.com/mahesh102005/terraform-EKS-project-" target="_blank" rel="noopener">View code on GitHub</a>
-    </article>
-    <article class="glass card tilt">
-      <h3>MWPF Glass portfolio</h3>
-      <p>Personal web application with a clean structure and environment-based configuration, deployed on AWS EC2 with CI/CD.</p>
-      <p class="tags"><span>AWS EC2</span><span>CI/CD</span><span>Git</span></p>
-      <a href="https://mwpf.in" target="_blank" rel="noopener">Visit live site</a>
-      <a href="https://github.com/mahesh102005/mwpf_portfolio" target="_blank" rel="noopener">View code on GitHub</a>
-    </article>
-  </div>
-</section>
-
-<section id="skills">
-  <h2>Skills</h2>
-  <div class="grid">
-    <article class="glass card"><h3>Cloud and DevOps</h3><p class="tags"><span>AWS EC2</span><span>AWS EKS</span><span>Docker</span><span>Kubernetes</span><span>Terraform</span><span>Ansible</span><span>Jenkins</span><span>GitHub Actions</span><span>CI/CD</span></p></article>
-    <article class="glass card"><h3>Scripting and tools</h3><p class="tags"><span>Python</span><span>Bash</span><span>Git</span><span>GitHub</span><span>Linux (Ubuntu)</span><span>Automated testing</span></p></article>
-  </div>
-</section>
-
-<section id="contact">
-  <h2>Hire me for your DevOps team</h2>
-  <div class="glass card">
-    <p>Email: <a href="mailto:maheshganorkar102005@mail.com">maheshganorkar102005@mail.com</a></p>
-    <p>Phone: <a href="tel:+918600526757">+91 86005 26757</a></p>
-    <p><a href="https://linkedin.com/in/mahesh-ganorkar-43164a291" target="_blank" rel="noopener">LinkedIn</a></p>
-    <p><a href="https://github.com/mahesh102005" target="_blank" rel="noopener">GitHub</a></p>
-    <button class="btn primary" id="copy">Copy email address</button>
-  </div>
-</section>
-</main>
-<script src="script.js"></script>
+  <!-- JavaScript file -->
+  <script src="script.js"></script>
 </body>
 </html>
