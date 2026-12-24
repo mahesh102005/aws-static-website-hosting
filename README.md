@@ -2,13 +2,13 @@
 
 | Field | Details |
 |---|---|
-| Intern ID | CIS1281 |
-| Full Name | Tanmay Ganesh Belsare |
-| No. of Weeks | 12 Weeks |
+| Intern ID | CIS1163 |
+| Full Name | Mahesh Vasant Ganorkar |
+| No. of Weeks | 16 Weeks |
 | Project Name | AWS Static Website Hosting |
 | Project Scope | Hosting a static website (HTML, CSS, JavaScript) on Amazon S3 using S3 static website hosting and a public-read bucket policy |
 | Domain | Cloud Computing |
-| Internship Period | 10 December 2026 - 04 March 2027 |
+| Internship Period | 05 December 2026 - 27 March 2027 |
 | Organization | Codtech IT Solutions Private Limited |
 
 ---
@@ -86,7 +86,7 @@ Replace `YOUR-BUCKET-NAME` with the real bucket name:
 
 ```bash
 # Clone the repository
-git clone https://github.com/tanmay-90/aws-static-website-hosting.git
+git clone https://github.com/mahesh102005/aws-static-website-hosting.git
 cd aws-static-website-hosting/website
 
 # Open index.html in a browser, or run a local server
